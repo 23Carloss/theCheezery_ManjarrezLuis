@@ -21,7 +21,7 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
 import gonzalez.carlos.components.CheezeryButton
-import gonzalez.carlos.data.models.Less_Purple
+import gonzalez.carlos.model.data.Less_Purple
 import gonzalez.carlos.thecheezery.R
 
 @Composable

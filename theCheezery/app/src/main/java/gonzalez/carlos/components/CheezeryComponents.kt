@@ -2,7 +2,6 @@ package gonzalez.carlos.components
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
-import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -26,11 +25,11 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import gonzalez.carlos.data.domain.Product
-import gonzalez.carlos.data.domain.ProductCategory
-import gonzalez.carlos.data.models.Brighter_Pink
-import gonzalez.carlos.data.models.Less_Purple
-import gonzalez.carlos.data.models.Very_purple
+import gonzalez.carlos.model.domain.Product
+import gonzalez.carlos.model.domain.ProductCategory
+import gonzalez.carlos.model.data.Brighter_Pink
+import gonzalez.carlos.model.data.Less_Purple
+import gonzalez.carlos.model.data.Very_purple
 import gonzalez.carlos.thecheezery.R
 
 @Composable

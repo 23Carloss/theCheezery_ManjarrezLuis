@@ -18,7 +18,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import gonzalez.carlos.components.CheezeryButton
-import gonzalez.carlos.data.models.Purple_grey
+import gonzalez.carlos.model.data.Purple_grey
 import gonzalez.carlos.thecheezery.R
 
 @Composable

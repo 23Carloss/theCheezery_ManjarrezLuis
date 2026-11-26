@@ -16,3 +16,6 @@ data class Products(val categoryId: String)
 
 @Serializable
 object Cart
+
+@Serializable
+object Combos

@@ -5,6 +5,8 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.material3.Scaffold
+import androidx.lifecycle.ViewModelProvider
+import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewmodel.compose.viewModel
 import gonzalez.carlos.navigation.MyApp
 import gonzalez.carlos.thecheezery.ui.theme.TheCheezeryTheme
@@ -17,7 +19,16 @@ class MainActivity : ComponentActivity() {
         setContent {
             TheCheezeryTheme {
                 Scaffold { innerPadding ->
-                    MyApp(innerPadding, viewModel<CheezeryViewModel>())
+                    val factory = object : ViewModelProvider.Factory {
+                        override fun <T : ViewModel> create(modelClass: Class<T>): T {
+                            if (modelClass.isAssignableFrom(CheezeryViewModel::class.java)) {
+                                @Suppress("UNCHECKED_CAST")
+                                return CheezeryViewModel(applicationContext) as T
+                            }
+                            throw IllegalArgumentException("ViewModel desconocido")
+                        }
+                    }
+                    MyApp(innerPadding, viewModel<CheezeryViewModel>(factory = factory))
                 }
             }
         }

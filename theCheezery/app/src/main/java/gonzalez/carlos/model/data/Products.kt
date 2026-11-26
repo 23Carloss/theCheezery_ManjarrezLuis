@@ -1,10 +1,10 @@
-package gonzalez.carlos.data.models
+package gonzalez.carlos.model.data
 
-import gonzalez.carlos.data.domain.Product
+import gonzalez.carlos.model.domain.Product
 import gonzalez.carlos.thecheezery.R
 
 val coldDrinks =  listOf<Product>(
-    Product("Caramel Frap", 5.0f, R.drawable.caramel_frap, "Caramel syrup meets coffee, milk and ice and whipped cream and buttery caramel sauce layer the love on top." ),
+    Product("Caramel Frap", 5.0f, R.drawable.caramel_frap, "Caramel syrup meets coffee, milk and ice and whipped cream and buttery caramel sauce layer the love on top.", categoryId = "cold_drinks" ),
     Product("Chocolate Frap", 6f,R.drawable.chocolate_frap, "Rich mocha-flavored sauce meets up with chocolaty chips, milk and ice for a blender bash."),
     Product("Cold Brew", 3f, R.drawable.coldbrew, "Created by steeping medium-to-coarse ground coffee in room temperature water for 12 hours or longer."),
     Product("Matcha Latte", 4f,R.drawable.matcha, "Leafy taste of matcha green tea powder with creamy milk and a little sugar for a flavor balance that will leave you feeling ready and raring to go."),

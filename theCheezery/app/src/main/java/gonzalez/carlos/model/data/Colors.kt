@@ -1,4 +1,4 @@
-package gonzalez.carlos.data.models
+package gonzalez.carlos.model.data
 
 import androidx.compose.ui.graphics.Color
 

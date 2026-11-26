@@ -1,4 +1,4 @@
-package gonzalez.carlos.data.domain
+package gonzalez.carlos.model.domain
 
 data class CartItem(
     val id: Long,

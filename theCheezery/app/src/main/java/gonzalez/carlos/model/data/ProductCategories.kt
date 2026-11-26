@@ -1,6 +1,6 @@
-package gonzalez.carlos.data.models
+package gonzalez.carlos.model.data
 
-import gonzalez.carlos.data.domain.ProductCategory
+import gonzalez.carlos.model.domain.ProductCategory
 
 val productCategories = listOf(
     ProductCategory("hot_drinks", "Hot Drinks", hotDrinks),

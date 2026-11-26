@@ -19,13 +19,14 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import gonzalez.carlos.components.CartButton
 import gonzalez.carlos.components.ProductRow
-import gonzalez.carlos.data.domain.Product
-import gonzalez.carlos.data.domain.ProductCategory
-import gonzalez.carlos.data.models.Pinky
+import gonzalez.carlos.model.domain.Product
+import gonzalez.carlos.model.domain.ProductCategory
+import gonzalez.carlos.model.data.Pinky
 
 @Composable
 fun ProductsScreen(
     category: ProductCategory,
+    products: List<Product>,
     onAddToCart: (Product) -> Unit,
     onCartClick: () -> Unit,
     onBack: () -> Unit
@@ -45,7 +46,7 @@ fun ProductsScreen(
             fontSize = 40.sp
         )
         LazyColumn(Modifier.weight(1f)) {
-            items(category.products, key = { it.name }) { product ->
+            items(products, key = { it.id }) { product ->
                 ProductRow(product, onAddToCart)
             }
         }

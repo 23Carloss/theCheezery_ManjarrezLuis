@@ -22,13 +22,15 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import gonzalez.carlos.components.asPrice
-import gonzalez.carlos.data.domain.CartItem
-import gonzalez.carlos.data.models.Less_Purple
-import gonzalez.carlos.data.models.Pinky
-import gonzalez.carlos.data.models.Very_purple
+import gonzalez.carlos.model.domain.CartItem
+import gonzalez.carlos.model.domain.Product
+import gonzalez.carlos.model.data.Less_Purple
+import gonzalez.carlos.model.data.Pinky
+import gonzalez.carlos.model.data.Very_purple
 import gonzalez.carlos.thecheezery.R
 
 @Composable
@@ -74,3 +76,13 @@ fun CartScreen(items: List<CartItem>, onRemove: (Long) -> Unit, onBack: () -> Un
         }
     }
 }
+@Composable
+@Preview
+fun preview(){
+    val product = Product("Caramel Frap", 5.0f, R.drawable.caramel_frap, "Caramel syrup meets coffee, milk and ice and whipped cream and buttery caramel sauce layer the love on top." )
+    val coldDrinks =  listOf<CartItem>(
+        CartItem(1, product)
+    )
+        CartScreen(coldDrinks, {}, {})
+}
+
